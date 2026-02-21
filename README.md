@@ -13,3 +13,5 @@ After cloning the repository, execute the following commands:
 **Deployment**
 The project has also been hosted on an AWS EC2 instance.
 http://ec2-13-48-29-63.eu-north-1.compute.amazonaws.com:5000
+
+Built by 22f2001382@ds.study.iitm.ac.in.
